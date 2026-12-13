@@ -113,6 +113,10 @@ authRouter.post(
       await prisma.user.update({ where: { id: user.id }, data: { failedLogins: 0, lockedUntil: null } });
     }
 
+    // Le rôle livreur n'existe plus : un compte qui n'a que ce rôle ne peut plus se connecter
+    if (user.memberships.length > 0 && user.memberships.every((m) => m.role === 'COURIER')) {
+      throw new AppError(403, 'ROLE_REMOVED', 'Le compte livreur a été supprimé');
+    }
     const accessToken = await issueSession(user.id, user.globalRole, res);
     res.json({
       accessToken,

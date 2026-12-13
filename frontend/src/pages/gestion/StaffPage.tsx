@@ -100,7 +100,7 @@ function Staff({ restaurantId }: { restaurantId: string }) {
         <div>
           <h2 className="text-xl font-semibold tracking-tight">Votre équipe</h2>
           <div className="mt-2 flex flex-wrap gap-2">
-            {ORDER.map((r) => (
+            {ORDER.filter((r) => r !== 'COURIER').map((r) => (
               <span key={r} className={`rounded-full px-2.5 py-1 text-xs font-semibold ${ROLE_INFO[r].style}`}>
                 {countOf(r)} {ROLE_INFO[r].label.toLowerCase()}
                 {countOf(r) > 1 ? 's' : ''}

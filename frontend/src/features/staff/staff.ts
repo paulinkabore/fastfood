@@ -9,7 +9,7 @@ export type StaffMember = {
   isActive: boolean;
 };
 
-export const ASSIGNABLE: StaffRole[] = ['CASHIER', 'COOK', 'WAITER', 'COURIER'];
+export const ASSIGNABLE: StaffRole[] = ['CASHIER', 'COOK', 'WAITER'];
 
 export const ROLE_INFO: Record<AnyRole, { label: string; screen: string; text: string; style: string }> = {
   MANAGER: {
@@ -37,9 +37,9 @@ export const ROLE_INFO: Record<AnyRole, { label: string; screen: string; text: s
     style: 'bg-emerald-50 text-emerald-700',
   },
   COURIER: {
-    label: 'Livreur',
-    screen: 'Livreur',
-    text: 'Prend les livraisons en préparation et les remet aux clients.',
+    label: 'Ancien livreur',
+    screen: 'Aucun',
+    text: 'Rôle supprimé : ce compte ne peut plus se connecter.',
     style: 'bg-rose-50 text-rose-700',
   },
 };
