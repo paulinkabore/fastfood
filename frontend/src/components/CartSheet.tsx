@@ -14,12 +14,10 @@ type Method = 'CASH' | 'MOBILE_MONEY';
 function MethodCard({
   active,
   title,
-  text,
   onSelect,
 }: {
   active: boolean;
   title: string;
-  text: string;
   onSelect: () => void;
 }) {
   return (
@@ -39,7 +37,6 @@ function MethodCard({
       </span>
       <span>
         <span className="block font-medium">{title}</span>
-        <span className="block text-sm text-stone-600">{text}</span>
       </span>
     </button>
   );
@@ -168,9 +165,6 @@ export function CartSheet({
               maxLength={20}
               className="w-full rounded-2xl border border-stone-200 bg-stone-50 px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-100"
             />
-            <p className="text-xs text-stone-500">
-              Le livreur vous appellera pour convenir du prix et de l’adresse de livraison.
-            </p>
           </div>
         )}
 
@@ -181,7 +175,6 @@ export function CartSheet({
               <MethodCard
                 active={method === 'CASH'}
                 title="Espèces à la caisse"
-                text="Vous réglez auprès du caissier, quand vous le souhaitez."
                 onSelect={() => setPicked('CASH')}
               />
             )}
@@ -189,7 +182,6 @@ export function CartSheet({
               <MethodCard
                 active={method === 'MOBILE_MONEY'}
                 title="Mobile Money"
-                text="Vous payez maintenant avec votre téléphone, le caissier valide ensuite votre paiement."
                 onSelect={() => setPicked('MOBILE_MONEY')}
               />
             )}

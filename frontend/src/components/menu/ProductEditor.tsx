@@ -215,9 +215,6 @@ export function ProductEditor({
               >
                 {shownImage ? 'Changer la photo' : 'Choisir une photo'}
               </button>
-              <p className="mt-1.5 text-xs text-stone-400">
-                JPG, PNG ou WebP, 2 Mo maximum. Envoyée à l’enregistrement.
-              </p>
               <input
                 ref={fileInput}
                 type="file"

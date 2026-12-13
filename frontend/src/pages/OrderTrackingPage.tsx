@@ -189,12 +189,6 @@ export default function OrderTrackingPage() {
         <p className="text-6xl font-semibold tracking-tight text-brand-500">#{order.number}</p>
         <h1 className="mt-4 text-xl font-semibold tracking-tight">{title}</h1>
         <p className="mt-1 text-sm text-stone-500">{text}</p>
-        {order.type === 'DELIVERY' && order.customerPhone && (
-          <p className="mt-3 rounded-2xl bg-stone-50 px-4 py-3 text-sm text-stone-600">
-            Le livreur vous appellera au <strong className="text-stone-900">{order.customerPhone}</strong>{' '}
-            pour convenir du prix de la livraison.
-          </p>
-        )}
 
         {index >= 0 && (
           <ol className="mt-7 flex items-start">
@@ -242,9 +236,6 @@ export default function OrderTrackingPage() {
 
         {canPayOnline && !checking && (
           <div className="mt-3 space-y-2">
-            <p className="text-sm text-stone-500">
-              Vous pouvez régler à la caisse, ou payer maintenant par Mobile Money.
-            </p>
             <button
               type="button"
               onClick={payMobileMoney}

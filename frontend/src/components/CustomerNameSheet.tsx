@@ -49,9 +49,6 @@ export function CustomerNameSheet({
       >
         <div>
           <h2 className="text-lg font-semibold tracking-tight">Commande à emporter #{order.number}</h2>
-          <p className="mt-1 text-sm text-stone-500">
-            Nom du client : il sera appelé au haut-parleur quand la commande sera prête.
-          </p>
         </div>
         <input
           autoFocus

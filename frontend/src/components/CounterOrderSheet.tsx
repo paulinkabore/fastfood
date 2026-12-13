@@ -283,11 +283,6 @@ export function CounterOrderSheet({
                   ))}
                 </select>
               )}
-              {type === 'TAKEAWAY' && (
-                <p className="px-1 text-sm text-stone-500">
-                  Commande à emporter : le nom du client est demandé avant l’encaissement.
-                </p>
-              )}
             </div>
           </div>
         </header>

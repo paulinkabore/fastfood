@@ -73,10 +73,6 @@ export function MobileMoneySheet({
           <p className="mt-1 text-xl font-semibold tracking-wide">{payerPhone ?? '—'}</p>
         </div>
 
-        <p className="text-sm text-stone-500">
-          Vérifiez que le numéro et le montant correspondent au message reçu de l’opérateur. Une fois validée,
-          la commande part en cuisine et le client reçoit son reçu.
-        </p>
 
         {rejecting && (
           <div className="space-y-2">

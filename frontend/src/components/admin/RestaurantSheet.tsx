@@ -120,12 +120,6 @@ export function RestaurantSheet({
             className={field}
           />
         </div>
-        {restaurant && (
-          <p className="rounded-2xl bg-stone-50 px-4 py-3 text-sm text-stone-500">
-            L’identifiant technique (« {restaurant.slug} ») ne change pas : les liens et les QR codes déjà
-            imprimés continuent de fonctionner.
-          </p>
-        )}
         {error && (
           <p className="rounded-2xl bg-red-50 px-4 py-3 text-sm font-medium text-red-700">{error}</p>
         )}

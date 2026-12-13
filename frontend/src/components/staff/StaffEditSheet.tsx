@@ -121,10 +121,6 @@ export function StaffEditSheet({
               </option>
             ))}
           </select>
-          <p className="text-xs text-stone-400">
-            Le nouveau rôle s’applique tout de suite côté serveur. La personne retrouve son nouvel écran à sa
-            prochaine connexion.
-          </p>
           <button
             type="button"
             disabled={busy !== null}
@@ -140,8 +136,7 @@ export function StaffEditSheet({
           {revealed && (
             <div className="space-y-2 rounded-2xl bg-amber-50 p-3">
               <p className="text-sm text-amber-800">
-                <span className="font-semibold">Affiché une seule fois.</span> Ses sessions ouvertes sont
-                fermées.
+                <span className="font-semibold">Affiché une seule fois.</span>
               </p>
               <p className="rounded-xl bg-white px-3 py-2 font-mono text-base font-semibold">{revealed}</p>
               <div className="flex gap-2">

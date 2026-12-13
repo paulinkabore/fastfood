@@ -84,7 +84,6 @@ export function StaffSheet({
               </option>
             ))}
           </select>
-          <p className="mt-2 text-sm text-stone-500">{ROLE_INFO[role].text}</p>
         </div>
 
         <input

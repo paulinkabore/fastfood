@@ -211,7 +211,7 @@ function Service({ restaurantId, readOnly }: { restaurantId: string; readOnly: b
       <div className={readOnly ? 'space-y-5' : 'mx-auto max-w-6xl space-y-5 p-4'}>
         {readOnly && (
           <p className="rounded-2xl bg-stone-100 px-4 py-3 text-sm font-medium text-stone-600">
-            Consultation seule : le gérant peut voir ces commandes mais pas les modifier.
+            Consultation seule
           </p>
         )}
         <div className="flex flex-wrap items-center justify-between gap-3">

@@ -258,9 +258,6 @@ function Orders({ restaurantId }: { restaurantId: string }) {
                   )}
                 </div>
 
-                {o.paymentStatus === 'PENDING' && o.status !== 'CANCELLED' && (
-                  <p className="mt-2 text-xs text-stone-400">À encaisser depuis l’écran Caisse.</p>
-                )}
 
                 <div className="mt-4 flex flex-wrap gap-2 border-t border-stone-100 pt-3">
                   {hasReceipt && (

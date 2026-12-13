@@ -318,7 +318,7 @@ function Kitchen({ restaurantId, readOnly }: { restaurantId: string; readOnly: b
       <div className={readOnly ? undefined : 'mx-auto max-w-7xl p-4'}>
         {readOnly && (
           <p className="mb-4 rounded-2xl bg-stone-100 px-4 py-3 text-sm font-medium text-stone-600">
-            Consultation seule : le gérant peut voir ces commandes mais pas les modifier.
+            Consultation seule
           </p>
         )}
         {(error || actionError) && (

@@ -225,9 +225,6 @@ export function ManagersSheet({
 
                   {resetFor === m.id && (
                     <div className="mt-3 space-y-2 rounded-2xl bg-white p-3 ring-1 ring-stone-200">
-                      <p className="text-xs text-stone-500">
-                        Ses sessions ouvertes seront fermées : il devra se reconnecter avec ce mot de passe.
-                      </p>
                       <div className="flex flex-wrap gap-2">
                         <input
                           value={resetPw}

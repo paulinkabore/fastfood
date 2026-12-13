@@ -279,9 +279,6 @@ function Tables({ restaurantId }: { restaurantId: string }) {
 
       <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
         <h2 className="font-semibold tracking-tight">Combien de tables avez-vous ?</h2>
-        <p className="text-sm text-stone-500">
-          Entrez le nombre : toutes les tables et tous leurs QR codes sont créés d’un coup.
-        </p>
         <form onSubmit={generateAll} className="mt-4 flex flex-wrap gap-2">
           <input
             value={count}
@@ -314,18 +311,10 @@ function Tables({ restaurantId }: { restaurantId: string }) {
             {busy === 'pdf' ? 'Préparation…' : 'Imprimer tous les QR (PDF)'}
           </button>
         </form>
-        {tables.length > 0 && (
-          <p className="mt-2 text-xs text-stone-400">
-            Vous avez déjà {tables.length} table{tables.length > 1 ? 's' : ''} : seules les tables manquantes sont créées.
-          </p>
-        )}
       </section>
 
       <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
         <h2 className="font-semibold tracking-tight">QR code « À emporter »</h2>
-        <p className="text-sm text-stone-500">
-          Pour les clients sans table : le comptoir, l’entrée, une affiche.
-        </p>
         {takeaway ? (
           <QrBlock
             qr={takeaway}

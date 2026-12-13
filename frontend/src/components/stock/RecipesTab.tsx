@@ -98,10 +98,6 @@ function RecipeSheet({
       </div>
 
       <div className="flex-1 space-y-4 overflow-y-auto px-5 py-5">
-        <p className="rounded-2xl bg-stone-50 px-4 py-3 text-sm text-stone-500">
-          Indiquez ce que consomme <span className="font-medium">une seule unité</span> de ce produit. Le stock
-          est déduit quand la cuisine lance la préparation.
-        </p>
 
         {lines.length === 0 && (
           <p className="text-sm text-stone-400">Aucun ingrédient : ce produit ne consomme pas de stock.</p>

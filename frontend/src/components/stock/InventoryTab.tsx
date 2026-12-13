@@ -84,10 +84,6 @@ export function InventoryTab({
     <>
       <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
         <h2 className="font-semibold tracking-tight">Inventaire</h2>
-        <p className="mt-1 text-sm text-stone-500">
-          Comptez ce qu’il y a vraiment en réserve et saisissez-le. Laissez vide ce que vous ne comptez pas.
-          L’écart avec le stock théorique est enregistré.
-        </p>
 
         <ul className="mt-4 divide-y divide-stone-100">
           {ingredients.map((i) => {

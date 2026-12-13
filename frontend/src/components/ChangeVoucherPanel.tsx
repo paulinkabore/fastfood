@@ -76,9 +76,6 @@ export function ChangeVoucherPanel({
             <span>À rendre maintenant : {fcfa(change - value)}</span>
             <span>Bon : {fcfa(value)}</span>
           </p>
-          <p className="text-xs text-amber-800">
-            En confirmant, le bon et le reçu de caisse s’impriment automatiquement.
-          </p>
         </>
       ) : (
         <p className="text-sm font-medium text-red-700">Saisissez un montant entre 1 et {fcfa(change)}.</p>

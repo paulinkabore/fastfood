@@ -79,7 +79,6 @@ export function CategoryEditor({
             inputMode="numeric"
             className={field}
           />
-          <p className="mt-1 text-xs text-stone-400">Le plus petit nombre s’affiche en premier.</p>
         </div>
         {category && (
           <label className="flex items-center gap-3 rounded-2xl bg-stone-50 px-4 py-3">

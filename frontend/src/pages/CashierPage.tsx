@@ -453,7 +453,7 @@ function Cashier({ restaurantId, readOnly }: { restaurantId: string; readOnly: b
 
         {readOnly && (
           <p className="rounded-2xl bg-stone-100 px-4 py-3 text-sm font-medium text-stone-600">
-            Consultation seule : le gérant peut voir les commandes et les reçus, mais pas encaisser ni gérer une caisse.
+            Consultation seule
           </p>
         )}
 
@@ -496,9 +496,6 @@ function Cashier({ restaurantId, readOnly }: { restaurantId: string; readOnly: b
             <div className="space-y-4">
               <div>
                 <h2 className="font-semibold tracking-tight">Ma caisse est fermée</h2>
-                <p className="text-sm text-stone-500">
-                  Ouvrez-la avec votre fond de caisse pour pouvoir encaisser.
-                </p>
               </div>
               <div className="flex flex-wrap gap-2">
                 <input

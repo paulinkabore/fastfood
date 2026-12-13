@@ -39,11 +39,10 @@ function Kpi({
   );
 }
 
-function Card({ title, subtitle, children }: { title: string; subtitle?: string; children: React.ReactNode }) {
+function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
       <h2 className="font-semibold tracking-tight">{title}</h2>
-      {subtitle && <p className="text-sm text-stone-500">{subtitle}</p>}
       <div className="mt-4">{children}</div>
     </section>
   );
@@ -206,7 +205,6 @@ function Statistics({ restaurantId }: { restaurantId: string }) {
               dark
               label="Ventes"
               value={fcfa(s!.salesFcfa)}
-              hint="commandes non annulées, payées ou non"
             />
             <Kpi label="Commandes" value={String(s!.ordersCount)} hint={`panier moyen ${fcfa(s!.averageBasketFcfa)}`} />
             <Kpi
@@ -254,7 +252,7 @@ function Statistics({ restaurantId }: { restaurantId: string }) {
           )}
 
           {data.range.days > 1 && (
-            <Card title="Ventes par jour" subtitle="Chiffre d’affaires des commandes comptées">
+            <Card title="Ventes par jour">
               <BarChart
                 ariaLabel="Ventes par jour"
                 items={data.byDay.map((d) => ({
@@ -266,7 +264,7 @@ function Statistics({ restaurantId }: { restaurantId: string }) {
             </Card>
           )}
 
-          <Card title="Commandes par heure" subtitle="Les heures les plus chargées de la période">
+          <Card title="Commandes par heure">
             <BarChart
               ariaLabel="Commandes par heure"
               tone="bg-stone-800"
@@ -279,7 +277,7 @@ function Statistics({ restaurantId }: { restaurantId: string }) {
           </Card>
 
           <div className="grid gap-6 lg:grid-cols-2">
-            <Card title="Produits les plus vendus" subtitle="Classés par quantité">
+            <Card title="Produits les plus vendus">
               {data.topProducts.length === 0 ? (
                 <p className="text-sm text-stone-400">Aucune vente.</p>
               ) : (
@@ -308,7 +306,7 @@ function Statistics({ restaurantId }: { restaurantId: string }) {
               )}
             </Card>
 
-            <Card title="Modes de paiement" subtitle="Paiements confirmés sur la période">
+            <Card title="Modes de paiement">
               {data.paymentMethods.length === 0 ? (
                 <p className="text-sm text-stone-400">Aucun paiement.</p>
               ) : (

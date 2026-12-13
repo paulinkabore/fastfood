@@ -114,9 +114,6 @@ function Security() {
         ) : (
           <>
             <h2 className="font-semibold tracking-tight">Adresses les plus actives</h2>
-            <p className="mt-0.5 text-xs text-stone-500">
-              Une même adresse qui revient très souvent peut être une tentative d’intrusion.
-            </p>
             <ul className="mt-3 space-y-1.5">
               {data?.topIps.map((i) => (
                 <li key={i.ip} className="flex justify-between rounded-xl bg-stone-50 px-3 py-2 text-sm">

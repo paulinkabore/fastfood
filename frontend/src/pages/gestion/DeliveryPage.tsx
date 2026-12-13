@@ -122,10 +122,6 @@ function Delivery({ restaurantId }: { restaurantId: string }) {
 
       <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
         <h2 className="font-semibold tracking-tight">Lien de livraison</h2>
-        <p className="mt-1 text-sm text-stone-500">
-          Partagez ce lien (WhatsApp, Facebook, affiche). Il ouvre le menu : le client commande, laisse son
-          nom et son téléphone, puis le livreur le rappelle pour convenir du prix de la livraison.
-        </p>
 
         {loading ? (
           <div className="mt-4 h-24 animate-pulse rounded-2xl bg-stone-100" />
@@ -214,17 +210,6 @@ function Delivery({ restaurantId }: { restaurantId: string }) {
             {busy === 'create' ? 'Création…' : 'Activer la livraison et créer le lien'}
           </button>
         )}
-      </section>
-
-      <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
-        <h2 className="font-semibold tracking-tight">Comment ça marche</h2>
-        <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-stone-600">
-          <li>Le client ouvre le lien et voit votre menu.</li>
-          <li>Il choisit ses plats, puis indique son nom et son numéro de téléphone.</li>
-          <li>La commande arrive en cuisine et dans l’écran « Serveur », section « Livraison ».</li>
-          <li>Le livreur appelle le client pour convenir du prix de la livraison.</li>
-          <li>Le serveur touche « Marquer livrée » une fois la commande remise.</li>
-        </ol>
       </section>
 
       {ask && (

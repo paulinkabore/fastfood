@@ -42,10 +42,6 @@ function Announcer({ restaurantId, standalone }: { restaurantId: string; standal
     <div className="space-y-5">
       <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200/70">
         <h2 className="text-lg font-semibold tracking-tight">Annonces vocales</h2>
-        <p className="mt-1 text-sm text-stone-500">
-          Branchez cet appareil aux haut-parleurs (câble jack, Bluetooth ou HDMI), activez les annonces et laissez
-          cette page ouverte. Quand le cuisinier marque une commande « prête », elle est annoncée deux fois : « La commande de la table 5 est prête ».
-        </p>
         <button
           type="button"
           onClick={() => {
